@@ -1,7 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import { ThemeProvider } from './context/ThemeContext'
 
-import Header from './components/header/Header'
+import Header from './components/Header/Header'
 import Menu from './components/Menu/Menu'
 import Footer from './components/Footer/Footer'
 
